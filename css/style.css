@@ -192,13 +192,13 @@ img { display: block; max-width: 100%; }
   transition: all 0.3s var(--ease);
 }
 .lang-toggle:hover { color: var(--brown); border-color: var(--brown); }
-.nav--faded .lang-toggle { color: rgba(255,255,255,0.7); border-color: rgba(255,255,255,0.25); }
-.nav--faded .lang-toggle:hover { color: #fff; border-color: rgba(255,255,255,0.5); }
+.nav--faded .lang-toggle { color: #fff; border-color: rgba(255,255,255,0.6); }
+.nav--faded .lang-toggle:hover { color: var(--brown-d); background: #fff; border-color: #fff; }
 .mob-menu .lang-toggle {
-  color: rgba(255,255,255,0.7); border-color: rgba(255,255,255,0.25);
+  color: #fff; border-color: rgba(255,255,255,0.6);
   margin-top: 12px; align-self: center;
 }
-.mob-menu .lang-toggle:hover { color: #fff; border-color: rgba(255,255,255,0.5); }
+.mob-menu .lang-toggle:hover { color: var(--brown-d); background: #fff; border-color: #fff; }
 
 .nav__burger {
   display: none; background: none; border: none; cursor: pointer;
@@ -301,6 +301,8 @@ img { display: block; max-width: 100%; }
 .nav--faded ~ .mob-menu .mob-menu__hours { color: rgba(94,73,64,0.45); }
 .nav--faded ~ .mob-menu .mob-menu__phone:hover { color: var(--brown-d); }
 .nav--faded ~ .mob-menu .mob-menu__phone-note { color: rgba(94,73,64,0.3); }
+.nav--faded ~ .mob-menu .lang-toggle { color: var(--brown-d); border-color: rgba(94,73,64,0.5); }
+.nav--faded ~ .mob-menu .lang-toggle:hover { color: var(--beige); background: var(--brown-d); border-color: var(--brown-d); }
 
 /* ── HERO ── */
 .hero {
