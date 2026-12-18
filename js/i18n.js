@@ -300,7 +300,21 @@
     'ct.hours': 'Hours',
     'ct.hours_desc': 'Sun to Thu <i class="hr-dot">●</i> 12h30 - 00h00<br>Fri & Sat <i class="hr-dot">●</i> 12h30 - 02h00',
     'ct.phone': 'Phone',
-    'ct.phone_note': 'Call to national mobile network'
+    'ct.phone_note': 'Call to national mobile network',
+
+    'vo.label': 'Gift Vouchers',
+    'vo.h1a': 'Not sure what to give?',
+    'vo.h1b': 'Give Sem Vergonha.',
+    'vo.p': 'A voucher for the whole menu — lunch, dinner or cocktails facing the sea. Use it all at once or over several visits.',
+    'vo.voucher': 'Voucher',
+    'vo.buy': 'Buy voucher',
+    'vo.secure': 'Secure payment',
+    'vo.email': 'Delivered by email',
+    'vo.valid': 'Valid for 12 months',
+    'vo.ribbon': 'The perfect gift',
+    'vo.tag': 'Gift voucher',
+    'vo.for': 'For someone special',
+    'vo.tagline': 'Some gifts are given shamelessly.'
   };
 
   var stored = new Map();
