@@ -81,6 +81,8 @@
     'footer.hours': 'Hours',
     'footer.contact': 'Contact',
     'footer.follow': 'Follow us',
+    'footer.complaints': 'Complaints Book',
+    'footer.complaints_note': 'Livro de Reclama\u00e7\u00f5es',
     'hours.weekdays': 'Sun to Thu <i class="hr-dot">●</i> 12h30 - 00h00',
     'hours.weekend': 'Fri & Sat <i class="hr-dot">●</i> 12h30 - 02h00',
     'footer.rights': '&copy; 2026 Sem Vergonha. All rights reserved.',

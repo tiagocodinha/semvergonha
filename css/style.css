@@ -1143,6 +1143,25 @@ a.contacts__card--link:hover .contacts__icon { color: var(--brown-d); }
 }
 .footer__social a:hover { color: #fff; }
 .footer__social svg { display: block; }
+/* Livro de Reclamacoes Eletronico (DL 156/2005, art. 5.o-B): manter visivel e com contraste */
+.footer__grid:has(.footer__col--complaints) {
+  grid-template-columns: repeat(4, auto); justify-content: space-between;
+}
+.footer__col--complaints { align-self: center; }
+.footer__complaints-row {
+  text-align: center; margin-bottom: 28px; padding-bottom: 28px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.footer .footer__complaints {
+  display: inline-flex; align-items: center; gap: 12px;
+  min-height: 48px; color: #fff; white-space: nowrap;
+  transition: opacity 0.3s;
+}
+.footer .footer__complaints:hover { opacity: 0.8; }
+.footer .footer__complaints svg { flex: none; display: block; }
+.footer .footer__complaints-text { display: block; text-align: left; line-height: 1.25; color: #fff; }
+.footer .footer__complaints b { display: block; font-size: 0.88rem; font-weight: 600; }
+.footer .footer__complaints small { display: block; font-size: 0.72rem; opacity: 0.85; }
 /* Links legais no rodape (Privacidade · Cookies) */
 .footer__legal { display: inline-flex; align-items: center; gap: 9px; white-space: nowrap; }
 .footer__legal a { transition: color 0.3s; }
@@ -1182,6 +1201,7 @@ a.contacts__card--link:hover .contacts__icon { color: var(--brown-d); }
   .footer__brand { text-align: center; }
   .footer__logo-img { margin: 0 auto 8px; }
   .footer__nav { justify-content: center; }
+  .footer__grid:has(.footer__col--complaints) { grid-template-columns: 1fr 1fr; justify-content: stretch; }
 }
 
 @media (max-width: 768px) {
@@ -1217,6 +1237,7 @@ a.contacts__card--link:hover .contacts__icon { color: var(--brown-d); }
   .footer .wrap { padding: 0; max-width: none; }
   .footer__inner { padding: 32px 20px 24px; border-radius: 20px 20px 0 0; }
   .footer__grid { grid-template-columns: 1fr; gap: 24px; }
+  .footer__grid:has(.footer__col--complaints) { grid-template-columns: 1fr; }
   .footer__bottom { flex-direction: column; gap: 8px; text-align: center; }
   .footer__nav { gap: 16px; }
   .floating-reserve { bottom: 20px; right: 20px; padding: 12px 22px; font-size: 0.68rem; }
